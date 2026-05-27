@@ -23,6 +23,16 @@
         stored locally on the user's device unless the user chooses to export or
         share it through iOS sharing features.
       </p>
+      <p>
+        If the user chooses to connect GitHub, the app uses GitHub Device Flow
+        so the user authorizes their own GitHub account. The app requests the
+        narrow <code>read:user</code> scope, stores the resulting token only in
+        this device's Keychain, and sends that token only to GitHub API
+        endpoints needed to verify the signed-in account and scan public
+        bounty-related issue or pull request results. The app developer does
+        not receive or store GitHub tokens, GitHub profile data, or bounty
+        records.
+      </p>
 
       <h2>Purchases</h2>
       <p>
@@ -41,9 +51,10 @@
 
       <h2>Third-Party Services</h2>
       <p>
-        The first release does not require an account and does not connect to a
-        developer-operated backend. If a user imports GitHub or bounty platform
-        links, those links are stored as local records.
+        The app does not require an account and does not connect to a
+        developer-operated backend. Optional GitHub sync connects directly to
+        GitHub under GitHub's terms and privacy policy. If a user imports GitHub
+        or bounty platform links, those links are stored as local records.
       </p>
 
       <h2>Contact</h2>
